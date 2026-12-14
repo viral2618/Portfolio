@@ -178,24 +178,25 @@ export const C = {
     },
     {
       t: "Defenda",
-      d: "Cybersecurity platform for threat detection and incident response",
+      d: "E-commerce application built end-to-end",
       y: "2026",
-      tag: "Security",
-      tags: ["React", "Node.js", "Python", "Security"],
+      tag: "E-Commerce",
+      tags: ["React", "Node.js", "MongoDB", "E-Commerce"],
       c: ["#fca5a5", "#1f2dff"],
+      image: "/images/defenda.png",
       role: "Full Stack Developer",
       res: [
-        ["Threat", "Detection"],
-        ["Incident", "Response"],
-        ["Real-time", "Alerts"],
+        ["E-commerce", "Platform"],
+        ["End-to-end", "Developed"],
+        ["Full Stack", "Application"],
       ],
       story: [
         "The problem",
-        "Security teams struggle to detect and respond to threats across distributed systems in real time.",
+        "Building a complete e-commerce platform from product catalog to checkout and payments.",
       ],
       work: [
         "What I built",
-        "Built a cybersecurity platform for threat detection and incident response with real-time alerting and response workflows.",
+        "Developed Defenda, a full-stack e-commerce application end-to-end. Built product browsing, cart, checkout, payment integration, and admin dashboard with React frontend and Node.js/MongoDB backend.",
       ],
     },
     {
