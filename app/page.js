@@ -216,6 +216,7 @@ export default function Home() {
       const y = window.scrollY;
       const vh = window.innerHeight;
       nav?.classList.toggle("hide", y > ly && y > 300);
+      nav?.classList.toggle("scrolled", y > 40);
       ly = y;
       if (ab) {
         const a = ab.getBoundingClientRect();
