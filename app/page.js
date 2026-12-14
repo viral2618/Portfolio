@@ -159,7 +159,7 @@ export default function Home() {
         pn2.innerHTML = `
           <button class="x" id="cx" aria-label="Close project">×</button>
           <div style="--a:${p.c[0]};--b:${p.c[1]}" class="art s${i % 4}${p.image ? " has-img" : ""}">${img}</div>
-          <h3>${p.t}</h3>
+          <h3>${p.t}${p.company ? ' <span class="cp">Company Project</span>' : ''}</h3>
           <div class="tags">${p.tags.map((t) => `<span>${t}</span>`).join("")}<span>${p.y}</span></div>
           <p>${p.d}. My role: ${p.role}.</p>
           <div class="mt">${p.res.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join("")}</div>
@@ -427,6 +427,7 @@ export default function Home() {
                 <div>
                   <h3>
                     {p.t}
+                    {p.company && <span className="cp">Company Project</span>}
                     <small>{p.d}</small>
                   </h3>
                 </div>
