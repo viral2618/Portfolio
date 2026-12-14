@@ -194,10 +194,16 @@ export default function Home() {
         pv.innerHTML = p.image
           ? `<img src="${p.image}" alt="${p.t}" /><span class="wmask" aria-hidden="true">${p.tag || "Project"}</span>`
           : "";
+        pv.style.backgroundImage = p.image ? `url("${p.image}")` : "";
+        pv.style.backgroundSize = p.image ? "cover" : "";
+        pv.style.backgroundPosition = p.image ? "center 40%" : "";
         pvOn = true;
       };
       const leave = () => {
         pv?.classList.remove("on");
+        pv.style.backgroundImage = "";
+        pv.style.backgroundSize = "";
+        pv.style.backgroundPosition = "";
         pvOn = false;
       };
       const click = () => openCase(idx);
