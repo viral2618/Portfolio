@@ -21,6 +21,7 @@ function Art({ p, i, className = "" }) {
   return (
     <div className={cls} style={{ "--a": p.c[0], "--b": p.c[1] }}>
       {p.image ? <img src={p.image} alt={p.t} loading="lazy" /> : null}
+      {p.image ? <span className="wmask" aria-hidden="true">{p.tag || "Project"}</span> : null}
     </div>
   );
 }
@@ -153,7 +154,7 @@ export default function Home() {
       lastFocus = document.activeElement;
       if (pn2) {
         const img = p.image
-          ? `<img src="${p.image}" alt="${p.t}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"/>`
+          ? `<img src="${p.image}" alt="${p.t}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"/><span class="wmask" aria-hidden="true">${p.tag || "Project"}</span>`
           : "";
         pn2.innerHTML = `
           <button class="x" id="cx" aria-label="Close project">×</button>
@@ -190,7 +191,9 @@ export default function Home() {
         pv.style.setProperty("--a", p.c[0]);
         pv.style.setProperty("--b", p.c[1]);
         pv.className = `art s${idx % 4}${p.image ? " has-img" : ""} on`;
-        pv.innerHTML = p.image ? `<img src="${p.image}" alt="${p.t}" />` : "";
+        pv.innerHTML = p.image
+          ? `<img src="${p.image}" alt="${p.t}" /><span class="wmask" aria-hidden="true">${p.tag || "Project"}</span>`
+          : "";
         pvOn = true;
       };
       const leave = () => {
